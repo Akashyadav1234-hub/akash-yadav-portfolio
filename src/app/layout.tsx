@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Akash Yadav | Cybersecurity & Software Engineer",
@@ -64,6 +65,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-[#F8FAFC] text-slate-900 antialiased dark:bg-[#070D19] dark:text-slate-100 selection:bg-sky-500/30 selection:text-sky-300">
         {children}
+        import {Analytics} from "@vercel/analytics/next";
       </body>
     </html>
   );
